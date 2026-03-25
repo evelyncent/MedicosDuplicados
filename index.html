@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html class="sg--template" id="sg" lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="IE=edge" http-equiv="X-UA-Compatible">
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport">
+
+<meta content="teva_scs" name="sg_context">
+<title>Login</title>
+<link href="assets/images/favicon-08e1aa6c462bb20bfcb598eac46efdb0.ico" rel="icon" type="image/ico" />
+<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+<link href="/assets/stylesheets/font_teva_sans_latin.bundle-af3cdeb8e8359cfd16f2.css" rel="stylesheet" media="all" id="sg-font-switch" />
+<script>
+  var url = localStorage.getItem('sg-font-switch.v2');
+  if (url) document.getElementById('sg-font-switch').href = url;
+</script>
+<link href="assets/stylesheets/styleguide.bundle-618e1f61380e79daab56.css" rel="stylesheet" media="all" />
+<link href="assets/stylesheets/sg_styleguide.bundle-427e93cefaca9d8b5f48.css" rel="stylesheet" media="all" />
+<link href="assets/stylesheets/core_teva_scs.bundle-ce6020c7d3d48e063b56.css" rel="stylesheet" media="all" />
+<script src="assets/javascripts/styleguide.bundle-618e1f61380e79daab56.js"></script>
+<script src="assets/javascripts/sg_styleguide.bundle-427e93cefaca9d8b5f48.js"></script>
+<script src="assets/javascripts/core_teva_scs.bundle-ce6020c7d3d48e063b56.js"></script>
+<link href="assets/stylesheets/combined_teva_scs.bundle-754478d16290e8771252.css" rel="stylesheet" />
+<script src="assets/javascripts/combined_teva_scs.bundle-754478d16290e8771252.js" defer="defer"></script>
+
+</head>
+<body class="teva_scs teva_scs_guide teva_scs_guide_templates teva_scs_guide_templates_minimal teva_scs_guide_templates_minimal_login">
+<div class="sg-layout">
+<div class="sg-layout__overlay">
+<img class="sg-qr">
+
+</div>
+<div class="sg-layout__triggers">
+<div class="sg-layout__trigger-group sg-layout__trigger-group--permanent">
+<div class="sg-button sg-button-menu">
+<a class="sg-button-menu__hitarea sg-button-menu__hitarea--show" href="#sg">Open</a>
+<a class="sg-button-menu__hitarea sg-button-menu__hitarea--hide" href="#">Close</a>
+<span class="sg-button-menu__kebab"></span>
+</div>
+
+</div>
+<div class="sg-layout__trigger-group sg-layout__trigger-group--menu">
+<a href="/teva_scs/plain/templates/minimal/login.html" target="_blank" class="sg-button sg-button-standalone" title="Show page outside styleguide">Show page outside styleguide</a>
+
+<button class="sg-button sg-button-direction" title="Toggle direction">Toggle direction</button>
+
+</div>
+</div>
+<div class="sg-layout__master">
+<div class="sg-scrollpane sg-scrollpane--master">
+<div class="sg-sidebar">
+<div class="sg-sidebar__head">
+<a href="/" class="sg-sidebar__logo"><img src="/assets/images/logos/logo_teva.svg" class="sg-sidebar__logo-image" alt="Logo teva" />
+</a><a href="/" class="sg-sidebar__title">Teva VIsion</a>
+</div>
+<div class="sg-sidebar__nav">
+<div class="sg-sidebar__nav-title">Font Face</div>
+<div class="sg-font-switch">
+<div class="sg-dropdown" data-sg-trigger="font-switch">
+<div class="sg-dropdown__label">Teva Sans Latin</div>
+<ul class="sg-dropdown__list">
+<li class="sg-dropdown__item">
+<button class="sg-dropdown__trigger" data-value="/assets/stylesheets/font_teva_sans_latin.bundle-af3cdeb8e8359cfd16f2.css">Teva Sans Latin</button>
+</li>
+<li class="sg-dropdown__separator">
+<li class="sg-dropdown__item">
+<button class="sg-dropdown__trigger" data-value="/assets/stylesheets/font_noto_sans_latin_cyrillic.bundle-70fff70789d460fadb4e.css">Noto Sans Cyrillic</button>
+</li>
+<li class="sg-dropdown__item">
+<button class="sg-dropdown__trigger" data-value="/assets/stylesheets/font_afek_hebrew_teva_sans_latin.bundle-fa6fd693cb5941b99550.css">Afek Hebrew / Teva Sans Latin</button>
+</li>
+<li class="sg-dropdown__item">
+<button class="sg-dropdown__trigger" data-value="/assets/stylesheets/font_afek_hebrew_noto_sans_latin.bundle-3e5a6548e9e1d000dc58.css">Afek Hebrew / Noto Sans Latin</button>
+</li>
+</ul>
+</div>
+
+</div>
+
+<hr>
+<div class="sg-sidebar__nav-title">Drafts & Templates</div>
+<ul class="sg-navigation__level sg-navigation__level--root">
+<li class="sg-navigation__item sg-navigation__item--root">
+<input class="sg-navigation__trigger-state" id="sg-8ae88e-state" name="sg-8ae88e" type="checkbox">
+<label class="sg-navigation__interact sg-navigation__interact--root sg-navigation__label sg-navigation__label--root sg-navigation__trigger sg-navigation__trigger--root" for="sg-8ae88e-state">Teva Global</label>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-0">
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Templates</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/home.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Homepage</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/lobby-page--mood-header.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Lobby Page - Mood header</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/lobby-page--intro-header.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Lobby Page - Intro header</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/stories-overview.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Story Overview</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/stories-detail.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Story Detail</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/news-overview.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">News Overview</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/news-detail.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">News Detail</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/article-generic.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Article Page</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/contact.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Contact</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/country-detail.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Country detail page</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/product-country-switch.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Product country switch</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/search-results.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Search result</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/faq.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">FAQ</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/organization-overview.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Organization Overview</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/organization-detail.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Organization Detail</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/pipeline.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Pipeline</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/popup.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Popup</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/templates/timeline.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Timeline</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Drafts</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/drafts/article-master.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Article (Master)</a>
+</li>
+</ul>
+
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--root">
+<input checked="checked" class="sg-navigation__trigger-state" id="sg-14daea-state" name="sg-14daea" type="checkbox">
+<label class="sg-has-active-desc sg-navigation__interact sg-navigation__interact--root sg-navigation__label sg-navigation__label--root sg-navigation__trigger sg-navigation__trigger--root" for="sg-14daea-state">Teva SCS</label>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-0">
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Templates - None Editable</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/none-editable/news-media-lobby.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">News Media Lobby</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/none-editable/news-overview.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">News Overview</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/none-editable/article-news.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Article News</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/none-editable/search-results.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Search Results</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/none-editable/contact.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Contact</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/none-editable/hcp-popup.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">HCP Popup</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/none-editable/marketing-popup.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Marketing Popup</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/none-editable/organization-overview.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Organization Overview</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/none-editable/organization-detail.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Organization Detail</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Templates - Standard SCS</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/standard/home.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Home</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/standard/article-generic.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Article Page</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/standard/article-content.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Content Page</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/standard/article-content.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Teaserable Content Page</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/standard/article-generic.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Article Page - flexible body</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/standard/article-disclaimer.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Disclaimer Page</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Templates - Extra SCS</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/extra/video-collection.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Video Collection</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/extra/podcast-collection.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Podcast Collection</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/extra/migraine-campaign.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Migraine Campaign</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/extra/cookie-consent.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Cookie Consent (Alert)</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/extra/region-switch.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Region Switch (Alert)</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/extra/stacked-alerts.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Stacked Alerts</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Templates - Life Effects</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/life-effects/home.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Home</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-2">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/guide/templates/life-effects/home--stacked-alerts.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">- Stacked Alerts</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/life-effects/health-topics-lobby.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Health topics lobby</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/life-effects/patient-contributor-lobby.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Patient contributor lobby</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/life-effects/patient-contributor.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Patient contributor</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/life-effects/article-content.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Content Page</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/life-effects/article-contributor.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Article Contributor</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/life-effects/article-video-contributor.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Video Contributor</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/life-effects/article-podcast-contributor.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Podcast Contributor</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Templates - Products SCS</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/product/product-areas.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Product Areas</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/product/product-catalogue.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Product Catalogue</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-2">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/guide/templates/product/product-catalogue--blank-slate.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">- Blank Slate</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/guide/templates/product/product-catalogue--canada.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">- Canada</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/product/product-page.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Product Page (Master)</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-2">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/guide/templates/product/product-page--outline.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">- Outline</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/guide/templates/product/product-page--argentina.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">- Argentina</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/guide/templates/product/product-page--hong-kong.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">- Hong Kong</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/product/product-recent-launches.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Recent Launches</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-2">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/guide/templates/product/product-recent-launches--blank-slate.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">- Blank Slate</a>
+</li>
+</ul>
+
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Templates - Minimal Layout SCS</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/minimal/login.html" class="sg-is-active sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Login</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/minimal/request-reset.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Request Reset</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/minimal/reset.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Reset</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/templates/minimal/register.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Register</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Drafts</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/article-master.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Article (Master)</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/article-master-hebrew.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Article (Master) -- Hebrew</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/healthcare-professional-resources.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Healthcare Professional Resources</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/canada-home.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Canada Homepage</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/canada-home-variant.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Canada Homepage (Variant)</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/canada-resources.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Canada Resources</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/canada-support.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Canada Support</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/canada-product-search.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Canada Product Search (Generic)</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/canada-product-page.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Canada Product Page (Generic)</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/canada-product-search-chp.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Canada Product Search (CHP)</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/canada-product-page-chp.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Canada Product Page (CHP)</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Drafts - Video Testing</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/video/video--gtm.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Video - Google Tag Manager</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/video/canada-video.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Canada Video</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/video/canada-video--with-slider.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Canada Video - Autoplay Slider</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Drafts - Infographic</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/drafts/infographic/infographic.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Infographic</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-2">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/guide/drafts/infographic/infographic--mixed-order.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">- Mixed Order</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/guide/drafts/infographic/infographic--placeholders.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">- Placeholders</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/guide/drafts/infographic/infographic--rtl.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">- Right to Left</a>
+</li>
+</ul>
+
+</li>
+</ul>
+
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--root">
+<input class="sg-navigation__trigger-state" id="sg-b78e98-state" name="sg-b78e98" type="checkbox">
+<label class="sg-navigation__interact sg-navigation__interact--root sg-navigation__label sg-navigation__label--root sg-navigation__trigger sg-navigation__trigger--root" for="sg-b78e98-state">Teva Product</label>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-0">
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Templates</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_product/guide/templates/layout.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Product Page</a>
+</li>
+</ul>
+
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--root">
+<input class="sg-navigation__trigger-state" id="sg-c73b39-state" name="sg-c73b39" type="checkbox">
+<label class="sg-navigation__interact sg-navigation__interact--root sg-navigation__label sg-navigation__label--root sg-navigation__trigger sg-navigation__trigger--root" for="sg-c73b39-state">Accessibility Testing</label>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-0">
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Templates</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/drafts/accessibility-testing/article.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Article</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/drafts/accessibility-testing/contact.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Contact</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/drafts/accessibility-testing/search-results.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Search result</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/drafts/accessibility-testing/health-topics-lobby.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Health topics lobby</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_global/guide/drafts/accessibility-testing/home.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Homepage</a>
+</li>
+</ul>
+
+</li>
+</ul>
+
+</li>
+</ul>
+
+</div>
+<div class="sg-sidebar__nav">
+<hr>
+<div class="sg-sidebar__nav-title">Primitives & components context</div>
+<div class="sg-context-switch">
+<div class="sg-dropdown">
+<div class="sg-dropdown__label">Teva SCS</div>
+<ul class="sg-dropdown__list">
+<li class="sg-dropdown__item">
+<a class="sg-dropdown__trigger" href="/teva_global">Teva Global</a>
+</li>
+<li class="sg-dropdown__item">
+<a class="sg-dropdown__trigger" href="/teva_scs">Teva SCS</a>
+</li>
+<li class="sg-dropdown__separator">
+<li class="sg-dropdown__item">
+<a class="sg-dropdown__trigger" href="/teva_product">Teva Product</a>
+</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+<div class="sg-sidebar__nav">
+<hr>
+<div class="sg-sidebar__nav-title">Primitives & components:  Teva SCS</div>
+<div class="sg-navigation">
+<ul class="sg-navigation__level sg-navigation__level--root">
+<li class="sg-navigation__item sg-navigation__item--root">
+<input class="sg-navigation__trigger-state" id="sg-ed2630-state" name="sg-ed2630" type="checkbox">
+<label class="sg-navigation__interact sg-navigation__interact--root sg-navigation__label sg-navigation__label--root sg-navigation__trigger sg-navigation__trigger--root" for="sg-ed2630-state">Getting started</label>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-0">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/guide/installation" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Installation</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/combined" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Combined Assets</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--root">
+<input class="sg-navigation__trigger-state" id="sg-e3b60b-state" name="sg-e3b60b" type="checkbox">
+<label class="sg-navigation__interact sg-navigation__interact--root sg-navigation__label sg-navigation__label--root sg-navigation__trigger sg-navigation__trigger--root" for="sg-e3b60b-state">Identity</label>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-0">
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Colors</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/guide/colors" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Colors</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/pattern" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Patterns</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/core/colors.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Color utilities</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Typography</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/core/typography.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Typography</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/typesystem" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Typesystem</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-2">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-2">
+<a href="/teva_scs/components/typesystem/modifiers.html" class="sg-navigation__interact sg-navigation__interact--sub-2 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-2 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-2 sg-navigation__link--sub">Modifiers</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/type" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Type utilities</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Iconography</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/icon" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Icons</a>
+</li>
+</ul>
+
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--root">
+<input class="sg-navigation__trigger-state" id="sg-044b02-state" name="sg-044b02" type="checkbox">
+<label class="sg-navigation__interact sg-navigation__interact--root sg-navigation__label sg-navigation__label--root sg-navigation__trigger sg-navigation__trigger--root" for="sg-044b02-state">Components</label>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-0">
+<li class="sg-navigation__item sg-navigation__item--hidden sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__interact--hidden sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__label--hidden sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub sg-navigation__link--hidden">Intro</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Image Components</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/circular-image" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Circular Image</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/moment-image" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Moment Image</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/rectangular-image" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Rectangular Image</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/accordion" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Accordion</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/alert" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Alert</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/area-link" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Area Link</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/article-meta-data" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Article Meta Data</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/badge" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Badge</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/banner" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Banner</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/breadcrumb" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Breadcrumb</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/button" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Button</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/card" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Card</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/contact-decision-tree" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Contact Decision Tree</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/content-layout" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Content Layout</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/content-rating" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Content Rating</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/container" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Container</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/country-select" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Country Select</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/country-select-countries" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Countries</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/country-select-layout" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Layout</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/country-select-link" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Link</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/country-select-lookup" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Lookup</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/display-header" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Display Header</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/drill-down" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Drill Down</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/figure" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Figure</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/footnote" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Footnote</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/footnote-marker" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Marker</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/form" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Form</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/form/validation.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Validation</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/grid" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Grid</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/infographic" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Infographic</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-bubble" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Bubble</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-bubble-grid" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Bubble Grid</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-bullet" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Bullet</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-card" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Card</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-counter" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Counter</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-counter-icon" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Counter Icon</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-filler" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Filler</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-layout" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Layout</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-visual-circle" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Visual Circle</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-visual-icon" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Visual Icon</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/infographic-visual-x-in-y" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Visual X in Y</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/loading-indicator" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Loading Indicator</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/media-object" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Media Object</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/modal" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Modal</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/modal/page-load.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Page Load</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/modal-layout" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Modal Layout</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/page" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Page</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/page-branding" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Branding</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/page-countries" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Countries</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/page-footer" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Footer</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/page-layout" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Layout</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/page-layout/minimal.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Layout (Minimal)</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/page-masthead" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Masthead</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/page-navigation" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Navigation</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/page-search" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Search</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/pagination" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Pagination</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/pop-navigation" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Pop Navigation</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/product-search" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Product Search</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/scrollpane" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Scrollpane</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/search-box" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Search Box</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/search-result" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Search Result</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/separator" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Separator</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/share-buttons" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Share Buttons</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/sidebar-section" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Sidebar Section</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/slider" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Slider</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/slider/options.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Options</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/slider/video.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Video</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/slider/card.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Card preset</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/slider/hero.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Hero preset</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/store-locator" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Store Locator</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/store-locator/filters.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Filters</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/store-locator/layout.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Layout Options</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/strip" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Strip</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/tab-panel" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Tab Panel</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/taxonomy" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Taxonomy</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--section sg-navigation__item--sub sg-navigation__item--sub-0">
+<span class="sg-navigation__label sg-navigation__label--section sg-navigation__label--sub sg-navigation__label--sub-0 sg-navigation__map sg-navigation__map--section sg-navigation__map--sub sg-navigation__map--sub-0">Timeline Components</span>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/timeline-era" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Timeline Era</a>
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/timeline-milestone" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">Timeline Milestone</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/video" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Video</a>
+<ul class="sg-navigation__level sg-navigation__level--sub sg-navigation__level--sub-1">
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-1">
+<a href="/teva_scs/components/video/button.html" class="sg-navigation__interact sg-navigation__interact--sub-1 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-1 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-1 sg-navigation__link--sub">- Button</a>
+</li>
+</ul>
+
+</li>
+<li class="sg-navigation__item sg-navigation__item--sub sg-navigation__item--sub-0">
+<a href="/teva_scs/components/wizard" class="sg-navigation__interact sg-navigation__interact--sub-0 sg-navigation__interact--sub sg-navigation__label sg-navigation__label--sub-0 sg-navigation__label--sub sg-navigation__link sg-navigation__link--sub-0 sg-navigation__link--sub">Wizard</a>
+</li>
+</ul>
+
+</li>
+</ul>
+
+<hr>
+<ul class="sg-navigation__level sg-navigation__level--root">
+<li class="sg-navigation__item sg-navigation__item--cleared sg-navigation__item--root">
+<a href="/changelog.html" class="sg-navigation__interact sg-navigation__interact--root sg-navigation__interact--cleared sg-navigation__label sg-navigation__label--root sg-navigation__label--cleared sg-navigation__link sg-navigation__link--root sg-navigation__link--cleared">Changelog</a>
+</li>
+</ul>
+
+
+</div>
+</div>
+</div>
+
+
+</div>
+</div>
+<div class="sg-layout__detail">
+<div class="sg-scrollpane sg-scrollpane--detail" tabindex="0">
+<div class="sg-main sg-main--template">
+<!-- Page Layout -->
+<div class="vi-page-layout vi-page-layout--minimal">
+<a class="vi-page-layout__skip-to-content" href="#vi-content">Skip to main content</a>
+<div class="vi-page-layout__panel vi-page-layout__panel--minimal">
+<!-- Page Branding -->
+<div class="vi-page-branding">
+<div class="vi-page-branding__main">
+<a class="vi-page-branding__link" href="#home-b2cc74" rel="home">
+<div class="vi-page-branding__logo">
+<img src="/assets/images/logos/logo_teva.svg" alt="Teva" />
+</div>
+<div class="vi-page-branding__extension">
+<em class="vi-page-branding__extension-text">United Kingdom</em>
+</div>
+</a>
+</div>
+</div>
+
+<div class="vi-page-layout__main" id="vi-content">
+<!-- Container  -->
+<div class="vi-container">
+<!-- Custom Utility Spacers -->
+<div class="my-30 my-md-50 my-lg-60">
+<!-- Container (mods: --column) -->
+<div class="vi-container vi-container--column">
+<!-- Custom Utility Spacers -->
+<div class="mt-30 mt-md-40 mb-15 mb-md-20 mb-xxl-30">
+<!-- Display Header type: dash  -->
+<div class="vi-display-header vi-display-header-dash vi-typesystem">
+<!-- Use h1-h6 depending page hierarchy -->
+<h1>Login
+</h1>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Container (mods: --column) -->
+<div class="vi-container vi-container--column">
+<!-- Custom Utility Spacers -->
+<div class="my-20 my-md-40">
+<!-- Content Layout  -->
+<div class="vi-content-layout">
+<div class="vi-content-layout__main">
+<div class="vi-typesystem vi-typesystem--article vi-typesystem--blockquote vi-typesystem--collapse-last">
+<!-- WYSIWYG -->
+<h2>Tumblr aesthetic listicle.</h2>
+<p>Occupy fashion axe humblebrag celiac intelligentsia synth wes anderson. Craft beer truffaut vhs squid scenester crucifix chicharrones portland. Truffaut irony bespoke skateboard fixie.</p>
+
+
+</div>
+<div class="my-30">
+<!-- Form  -->
+<form action="#form-8b1982" autocomplete="off" class="vi-form vi-typesystem" data-validate="true" novalidate>
+<div class="mb-30">
+<div class="vi-grid">
+<div class="vi-grid__row vi-grid__row--grid-20">
+<div class="col-md-8 form-group"><label for="control-58d6de">Email</label>
+<input class="form-control" data-msg="Please provide a valid email address." id="control-58d6de" name="name-ca8a97" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" placeholder="Email" required type="email">
+
+
+
+</div><div class="col-md-8 form-group"><label for="control-a4c9a9">Password</label>
+<input class="form-control" id="control-a4c9a9" name="name-8db829" placeholder="Password" required type="password">
+
+
+
+</div>
+</div>
+</div>
+<p class="mt-10">
+<a href="#sg-daa28d">I forgot my password</a>
+</p>
+</div>
+<!-- Button type: solid  -->
+<button type="submit" class="vi-btn-solid vi-btn-solid--accent-1 vi-btn">Log in
+</button>
+
+</form>
+
+<form action="?" method="POST">
+      <div class="g-recaptcha" data-sitekey="6Lc7GhEaAAAAAF8akBtWNOWgZHYQ6nd6I_Btt-5s"></div>
+      <br/>
+      <input type="submit" value="Submit">
+    </form>
+
+</div>
+<div class="vi-typesystem vi-typesystem--article vi-typesystem--blockquote vi-typesystem--collapse-last">
+<!-- WYSIWYG -->
+<h2>Chartreuse iphone park.</h2>
+<h3>Biodiesel 90's godard.</h3>
+<p>Gentrify celiac thundercats wayfarers 90's pour-over kogi five dollar toast. Cardigan art party hella pop-up celiac. Migas pinterest lomo post-ironic salvia intelligentsia brooklyn jean shorts. 3 wolf moon yr lomo taxidermy lumbersexual chillwave stumptown disrupt.</p>
+<!-- Button type: solid  -->
+<a href="#" class="vi-btn-solid vi-btn-solid--accent-1 vi-btn">Continue
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+</div>
+</div>
+</div>
+</div>
+
+
+
+</div>
+
+</div>
+</div>
+</div>
+
+</body>
+</html>

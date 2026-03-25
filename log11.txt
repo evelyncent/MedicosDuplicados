@@ -1,0 +1,2 @@
+11/29/2022 9:59:50 AM: WS_asignacionElvisGaldermaNEWFailed to convert parameter value from a String to a Int32.
+11/29/2022 10:02:13 AM: WS_asignacionElvisGaldermaNEWConversion failed when converting the varchar value '0014N00003GEHtfQAH' to data type int.

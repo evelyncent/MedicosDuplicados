@@ -1,0 +1,19 @@
+5/23/2024 3:34:15 PM: entramos
+5/23/2024 3:34:15 PM: Z:\APPS\PROD\webroot\Avanterlatam\medicos\rpt\medicos_5050.xlsx
+5/23/2024 3:42:28 PM: Entramos en DownloadFile
+5/23/2024 3:42:28 PM: Ruta del archivo: Z:\APPS\PROD\webroot\Avanterlatam\medicos\rpt\medicos_5050.xlsx
+5/23/2024 3:42:28 PM: El archivo existe, procediendo a leerlo.
+5/23/2024 3:42:28 PM: Archivo leído correctamente.
+5/23/2024 4:37:11 PM: Error en DownloadFile: Thread was being aborted.
+5/23/2024 8:37:24 PM: entramos
+5/23/2024 8:42:52 PM: entramos
+5/23/2024 8:43:52 PM: entramos
+5/23/2024 8:55:16 PM: entramos
+5/24/2024 12:23:00 PM: entramos
+5/24/2024 12:33:31 PM: entramos
+5/27/2024 10:02:08 AM: Edit Medico Labo:  Failed to convert parameter value from a String to a Int32.
+5/27/2024 3:08:51 PM: Edit Medico Labo:  Failed to convert parameter value from a String to a Int32.
+5/27/2024 3:11:44 PM: Edit Medico Labo:  Failed to convert parameter value from a String to a Int32.
+5/28/2024 12:06:34 PM: entramos
+5/30/2024 11:05:08 AM: entramos
+5/30/2024 11:07:41 AM: entramos

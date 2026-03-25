@@ -1,0 +1,126 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterAvanter.master.cs" Inherits="MasterAvanter" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avanter </title>
+     <script src="Content/js/jquery-3.6.0.min.js"></script>
+    <!--<script src="/Scripts/jquery-3.4.1.min.js" type="text/javascript"></script>-->
+    <!--<script src="Content/js/bootstrap.js" type="text/javascript"></script>-->
+    <script src="Content/js/bootstrap.bundle5.3.min.js" type="text/javascript"></script>
+    <!--<link href="Content/css/bootstrap.css" rel="stylesheet" type="text/css" />-->
+    <link href="Content/css/bootstrap5.3.min.css" rel="stylesheet" type="text/css" />
+
+    <script src="Scripts/generales.js" type="text/javascript"></script>
+    <script src="Scripts/general.js" type="text/javascript"></script>
+    <script src="Scripts/master.js" type="text/javascript"></script>
+    <script src="Scripts/CSJSRequestObject.js"></script>
+    <script src="Content/sweetalert2/sweetalert2NEW.js"></script>
+    <!--<link href="Content/sweetalert2/sweetalert2.css" rel="stylesheet" />-->
+  
+     <script type="text/javascript">
+
+      </script>
+
+    <div class="modal fade" id="myModal">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">  
+      <h4 class="modal-title">Error</h4>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      
+      </div>
+      <div class="modal-body">
+        <p></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+   <%--     <button type="button" class="btn btn-primary">Save changes</button>--%>
+      </div>
+    </div><!-- /.modal-content -->
+  </div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+<div class="modal fade " tabindex="-1" role="dialog" id="mensajes">
+  <div class="modal-dialog modal-sm">
+    <div class="modal-content">
+     <div class="modal-header">
+     <h4 class="modal-title"></h4>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+              
+      </div>
+         <div class="modal-body">
+        <p></p>
+      </div>
+       <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+   <%--     <button type="button" class="btn btn-primary">Save changes</button>--%>
+      </div>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar navbar-dark bg-fondo" style="-webkit-box-shadow: -2px -2px 7px 1px rgba(0,0,0,0.54);-moz-box-shadow: -2px -2px 7px 1px rgba(0,0,0,0.54);box-shadow: -2px -2px 7px 1px rgba(0,0,0,0.54);">
+  <div class="container-fluid" style="font-size: 18px;font-weight: 600;">
+    <a class="navbar-brand" href="#">
+      <img src="imagenes/logo_mat_header.png" class="d-inline-block align-top" alt="">
+    </a>
+    <div class="navbar-nav d-flex flex-row">
+      <a class="nav-link" href="ListadoMedicos.aspx" style="color: #07769c;">Listado de Médicos</a>
+      <a class="nav-link" href="Reportes.aspx" style="color: #07769c;">Reportes</a>
+    </div>
+    <form class="form-inline">
+      <label id="usrlog" class="navbar-text"></label>
+    </form>
+  </div>
+</nav>
+
+<style>
+.navbar-nav {
+    display: flex; /* Asegura que los elementos de la navegación se dispongan en fila */
+    align-items: center; /* Centra los elementos verticalmente */
+}
+
+.nav-link {
+    margin-right: 20px; /* Añade espacio entre los enlaces */
+    color: #07769c; /* Establece el color de los enlaces */
+}
+</style>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+<form runat="server" style="min-height: 80vh;">
+    <div id="menuprincipal">
+		<asp:LinkButton runat="server" OnClick="LogOut" Text="Cerrar" CssClass="btn btn-outline-primary my-2 my-sm-2" />
+    </div>
+  
+ <div class="container">
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+   </div>
+
+  
+</form>
+
+<footer class="page-footer font-small blue">
+  <!-- Copyright -->
+  <div class="footer-copyright text-center py-3">Avanter S.R.L. Integration For Success - Copyright © 2014 - Todos los derechos reservados.
+   <strong>
+       <a href="http://avanterlatam.com" target="_blank">www.avanterlatam.com</a>
+  </strong>
+  </div>
+  <!-- Copyright -->
+</footer>
+     <asp:ContentPlaceHolder ID="scripts" runat="server">
+    </asp:ContentPlaceHolder>
+
+
+</body>
+</html>
