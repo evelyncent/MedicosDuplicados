@@ -127,8 +127,8 @@ public partial class MasterAvanter : System.Web.UI.MasterPage
     protected void LogOut(object sender, EventArgs e)
     {
         // Utilizar el API de OWIN para cerrar la sesión
-        var authenticationManager = HttpContext.Current.GetOwinContext().Authentication;
-        authenticationManager.SignOut();
+        //var authenticationManager = HttpContext.Current.GetOwinContext().Authentication;
+        //authenticationManager.SignOut();
     
         // Redirigir al usuario a la página de login o a la página principal
         Response.Redirect("/medicos/Account/Login.aspx");

@@ -63,7 +63,7 @@ using System.Configuration;
                 dc.Close();
                 dc.Dispose();
 
-                Utiles.log("proc_actPreciosProd" + ex.Message);
+                //Utiles.log("proc_actPreciosProd" + ex.Message);
                 throw;
             }
         }
@@ -144,7 +144,7 @@ using System.Configuration;
 
                 dc.Close();
                 dc.Dispose();
-                Utiles.log("proc_actPreciosProd" + ex.Message);
+                //Utiles.log("proc_actPreciosProd" + ex.Message);
                 return ex.Message;
              
             }

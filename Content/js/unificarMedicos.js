@@ -343,3 +343,72 @@ function clearModalInputs() {
 	$('#medico2').removeClass('selected').removeClass('deselected')
 	$('#medico1').removeClass('selected').removeClass('deselected')
 }
+
+$(document).on("click", "#btnConfirmarUnificacion", function (e) {
+    e.preventDefault();
+
+    // Verificamos cuál de los dos médicos fue seleccionado como principal en el modal
+    const radioSeleccionado = document.querySelector('input[name="medicoSelect"]:checked');
+
+    if (!radioSeleccionado) {
+        Swal.fire("Atención", "Debes seleccionar cuál de los dos médicos será el Principal.", "info");
+        return;
+    }
+
+    // Obtenemos los IDs reales de los checkboxes seleccionados en la tabla
+    const checkedCheckboxes = document.querySelectorAll("#tablaMedicos .form-check-input:checked");
+    const idMedico1 = checkedCheckboxes[0].value;
+    const idMedico2 = checkedCheckboxes[1].value;
+
+    // Si el radio seleccionado es el del Médico 1, ese es el principal. Si no, es el 2.
+    let idPrincipal, idDuplicado;
+    if (radioSeleccionado.id === "medico1Radio") {
+        idPrincipal = idMedico1;
+        idDuplicado = idMedico2;
+    } else {
+        idPrincipal = idMedico2;
+        idDuplicado = idMedico1;
+    }
+
+    const codLab = $("#labo").val();
+
+    Swal.fire({
+        title: '¿Confirmar unificación?',
+        text: "Se moverán todas las recetas y mensajes al médico principal. Esta acción no se puede deshacer.",
+        icon: 'warning',
+        showCancelButton: true,
+        confirmButtonColor: '#3085d6',
+        cancelButtonColor: '#d33',
+        confirmButtonText: 'Sí, unificar',
+        cancelButtonText: 'Cancelar'
+    }).then((result) => {
+        if (result.isConfirmed) {
+            Swal.showLoading();
+
+            $.ajax({
+                type: "POST",
+                url: "UnificarMedicos.aspx/ProcesarUnificacion",
+                data: JSON.stringify({
+                    idPrincipal: parseInt(idPrincipal),
+                    idDuplicado: parseInt(idDuplicado),
+                    codLab: codLab
+                }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    if (response.d.Success) {
+                        Swal.fire('¡Logrado!', 'Los médicos han sido unificados correctamente.', 'success');
+                        $('#medicosModal').modal('hide');
+                        // Refrescamos la búsqueda para ver los cambios
+                        $("#btnBuscarMedico").click();
+                    } else {
+                        Swal.fire('Error de Validación', response.d.ErrorMessage, 'error');
+                    }
+                },
+                error: function (xhr, status, error) {
+                    Swal.fire('Error', 'No se pudo procesar la unificación.', 'error');
+                }
+            });
+        }
+    });
+});

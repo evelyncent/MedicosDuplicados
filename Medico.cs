@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Data;
-using System.Linq;
+
 using System.Text;
-using System.Threading.Tasks;
+
 
 /// <summary>
 /// Listado medicos Dermo
@@ -22,7 +22,7 @@ public class Medico
     public string APM { get; set; }
     public int idMedico { get; set; }
     public string DNI { get; set; }
-	public int? recetasUtilizadas { get; set; }
+	public int  recetasUtilizadas { get; set; }
 	public int idProvincia { get; set; }
     public string localidad { get; set; }
 	public string direccion { get; set; }

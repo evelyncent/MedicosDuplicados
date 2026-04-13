@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
+
 using System.Web;
 using System.Web.Services;//ESTO
 using System.Web.UI;
@@ -12,7 +12,9 @@ using System.Text;
 using System.Data.SqlClient;
 using System.Configuration;
 using System.Web.UI.HtmlControls;
-using Newtonsoft.Json;
+
+
+
 
 
 
@@ -46,17 +48,18 @@ public partial class UnificarMedicos : System.Web.UI.Page
 					ErrorMessage = "La combinación de parámetros es inválida."
 				};
 			}
-			
-           Select srv = new Select();
-           IList<Medico> medicos = srv.getMedicosCongresos(codLab,codMed,apellidoMed,nombreMed,idMedico);
-		   
-		  var medicosOrdenados = medicos.OrderBy(m => m.apellido).ThenBy(m => m.nombre).ToList();
 
+            Select srv = new Select();
+            IList<Medico> medicos = srv.getMedicosCongresos(codLab, codMed, apellidoMed, nombreMed, idMedico);
+
+            // En lugar de ordenar acá, devolvemos la lista directa. 
+            // (Si querés que aparezcan ordenados, después lo ajustamos en el SQL).
+            
 
             return new ApiResponse<IList<Medico>>
 			{
 				Success = true,
-				Data = medicosOrdenados
+				Data = medicos
             };
 
         }
@@ -116,5 +119,71 @@ public partial class UnificarMedicos : System.Web.UI.Page
 
 		return true;
 	}
+
+    [WebMethod]
+    public static ApiResponse<bool> ProcesarUnificacion(int idPrincipal, int idDuplicado, string codLab)
+    {
+        try
+        {
+            Select srv = new Select();
+
+            // 1. Buscamos ambos médicos para validar requisitos del Word
+            Medico principal = srv.getMedicoPorId(idPrincipal, codLab);
+            Medico duplicado = srv.getMedicoPorId(idDuplicado, codLab);
+
+            if (principal == null || duplicado == null)
+                return new ApiResponse<bool> { Success = false, ErrorMessage = "No se encontraron los médicos." };
+
+            // 2. REQUISITO WORD: Validar nombres en DERMO (No se pueden unificar si son distintos)
+            // Usamos ToUpper() y Trim() para que un espacio no nos bloquee
+            if (principal.nombre.Trim().ToUpper() != duplicado.nombre.Trim().ToUpper() ||
+                principal.apellido.Trim().ToUpper() != duplicado.apellido.Trim().ToUpper())
+            {
+                return new ApiResponse<bool>
+                {
+                    Success = false,
+                    ErrorMessage = "RESTRICCIÓN: Los nombres en DERMO no coinciden. No se permite la unificación."
+                };
+            }
+
+            // 3. REQUISITO WORD: Validar Códigos Internos (CodEnLabo)
+            if (!string.IsNullOrEmpty(principal.codigoEnLab) && !string.IsNullOrEmpty(duplicado.codigoEnLab))
+            {
+                if (principal.codigoEnLab != duplicado.codigoEnLab)
+                {
+                    return new ApiResponse<bool>
+                    {
+                        Success = false,
+                        ErrorMessage = "RESTRICCIÓN: Los médicos tienen distintos códigos internos de laboratorio. Requiere autorización manual."
+                    };
+                }
+            }
+
+            // 4. PROCESO DE UNIFICACIÓN (Updates en cascada)
+            // Usamos una transacción o una serie de updates para mover los registros
+            // Según el Word: MedicoMensaje, MedicoApmEnvio, MedicoApmH, RecetaEnvio, MedicoApm, RecetaCabecera
+
+            bool resultado = ProcesosDermo.UnificarRegistrosMedicos(idPrincipal, idDuplicado);
+
+            if (resultado)
+            {
+                // Opcional: Loguear la acción exitosa
+                LogBackDermo log = new LogBackDermo(DateTime.Now, "Unificación exitosa: ID " + idDuplicado + " movido a ID " + idPrincipal, "usuario", codLab, LogBackDermo.TipoLog.INFO);
+                Insert.I_LogBackDermo(log);
+
+                return new ApiResponse<bool> { Success = true, Data = true };
+            }
+            else
+            {
+                return new ApiResponse<bool> { Success = false, ErrorMessage = "Error al ejecutar los updates en la base de datos." };
+            }
+        }
+        catch (Exception ex)
+        {
+            LogBackDermo log = new LogBackDermo(DateTime.Now, "Error en ProcesarUnificacion: " + ex.Message, "usuario", codLab, LogBackDermo.TipoLog.ERROR);
+            Insert.I_LogBackDermo(log);
+            return new ApiResponse<bool> { Success = false, ErrorMessage = ex.Message };
+        }
+    }
 }
 

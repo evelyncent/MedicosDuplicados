@@ -277,7 +277,7 @@ public class Consultas1
 
             dc.Close();
             dc.Dispose();
-            Utiles.log("WS_asignacionElvisISDIN" + ex.Message);
+            //Utiles.log("WS_asignacionElvisISDIN" + ex.Message);
             return ex.Message;
 
         }

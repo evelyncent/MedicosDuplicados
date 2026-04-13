@@ -3,407 +3,202 @@ using System.Collections.Generic;
 using System.Configuration;
 using System.Data;
 using System.Data.SqlClient;
-using System.Linq;
 using System.Text;
-using System.Threading.Tasks;
-using System.Configuration;
-
 
 /// <summary>
 /// Consumir SP de DERMO
 /// </summary>
 public class Select
 {
-       public IList<Medico> getMedicosDermo(string codLab, string codMed, string apellidoMed, string nombreMed, string email)
+    public IList<Medico> getMedicosDermo(string codLab, string codMed, string apellidoMed, string nombreMed, string email)
+    {
+        Medico item = new Medico();
+        SqlConnection dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
+        try
         {
-            Medico item = new Medico();
-            SqlConnection dc;
-            try
+            SqlCommand command = new SqlCommand("getMedicosPlataformas", dc);
+            command.CommandType = CommandType.StoredProcedure;
+            command.Parameters.AddWithValue("@codLab", codLab);
+            command.Parameters.AddWithValue("@codMed", codMed);
+            command.Parameters.AddWithValue("@apellido", apellidoMed);
+            command.Parameters.AddWithValue("@nombre", nombreMed);
+            command.Parameters.AddWithValue("@email", email);
+
+            dc.Open();
+            IList<Medico> lista = new List<Medico>();
+            using (IDataReader lector = command.ExecuteReader())
             {
-                dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
-                IDataReader lector;
-                SqlCommand command = new SqlCommand();
-                command.CommandType = CommandType.StoredProcedure;
-                using (dc)
+                while (lector.Read())
                 {
-                    dc.Open();
-
-                    command.Connection = dc;
-
-                    var parametros = new SqlParameter[]
-                                 {
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@codLab",
-                                         Value = codLab
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@codMed",
-                                         Value = codMed
-                                     },
-                                     new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@apellido",
-                                         Value = apellidoMed
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@nombre",
-                                         Value = nombreMed
-                                     }
-,
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@email",
-                                         Value = email
-                                     }
-                                 };
-                    command.Parameters.AddRange(parametros);
-
-                    command.CommandText = "getMedicosPlataformas";
-                    lector = command.ExecuteReader();
-
-                    IList<Medico> lista;
-                    lista = new List<Medico>();
-
-                    while (lector.Read())
-                    {
-
-                        item = new Medico();
-                        item.CastDR(lector);
-                        lista.Add(item);
-                    }
-                    lector.Close();
-                    lector.Dispose();
-
-                    dc.Close(); dc.Dispose();
-                    return lista;
+                    item = new Medico();
+                    item.CastDR(lector);
+                    lista.Add(item);
                 }
             }
-            catch (Exception ex)
-            {
-                dc = new System.Data.SqlClient.SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
-                dc.Close(); dc.Dispose();
-                throw new Exception(ex.Message);
-            }
+            return lista;
         }
+        catch (Exception ex) { throw new Exception(ex.Message); }
+        finally { if (dc.State == ConnectionState.Open) dc.Close(); }
+    }
 
-       public IList<Medico> getMedicosCongresos(string codLab, string codMed, string apellidoMed, string nombreMed, int idMedico)
+    public IList<Medico> getMedicosCongresos(string codLab, string codMed, string apellidoMed, string nombreMed, int idMedico)
+    {
+        Medico item = new Medico();
+        SqlConnection dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
+        try
         {
-            Medico item = new Medico();
-            SqlConnection dc;
-            try
+            SqlCommand command = new SqlCommand("getMedicosCongresos", dc);
+            command.CommandType = CommandType.StoredProcedure;
+            command.Parameters.AddWithValue("@codLab", codLab);
+            command.Parameters.AddWithValue("@codMed", codMed);
+            command.Parameters.AddWithValue("@apellido", apellidoMed);
+            command.Parameters.AddWithValue("@nombre", nombreMed);
+            command.Parameters.AddWithValue("@idMedico", idMedico);
+
+            dc.Open();
+            IList<Medico> lista = new List<Medico>();
+            using (IDataReader lector = command.ExecuteReader())
             {
-                dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
-                IDataReader lector;
-                SqlCommand command = new SqlCommand();
-                command.CommandType = CommandType.StoredProcedure;
-                using (dc)
+                while (lector.Read())
                 {
-                    dc.Open();
-
-                    command.Connection = dc;
-
-                    var parametros = new SqlParameter[]
-                                 {
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@codLab",
-                                         Value = codLab
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@codMed",
-                                         Value = codMed
-                                     },
-                                     new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@apellido",
-                                         Value = apellidoMed
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@nombre",
-                                         Value = nombreMed
-                                     }
-,
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.Int,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@idMedico",
-                                         Value = idMedico
-                                     }
-                                 };
-                    command.Parameters.AddRange(parametros);
-
-                    command.CommandText = "getMedicosCongresos";
-                    lector = command.ExecuteReader();
-
-                    IList<Medico> lista;
-                    lista = new List<Medico>();
-
-                    while (lector.Read())
-                    {
-
-                        item = new Medico();
-                        item.CastDR(lector);
-                        lista.Add(item);
-                    }
-                    lector.Close();
-                    lector.Dispose();
-
-                    dc.Close(); dc.Dispose();
-                    return lista;
+                    item = new Medico();
+                    item.CastDR(lector);
+                    lista.Add(item);
                 }
             }
-            catch (Exception ex)
-            {
-                dc = new System.Data.SqlClient.SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
-                dc.Close(); dc.Dispose();
-                throw new Exception(ex.Message);
-            }
+            return lista;
         }
+        catch (Exception ex) { throw new Exception(ex.Message); }
+        finally { if (dc.State == ConnectionState.Open) dc.Close(); }
+    }
 
-
-
-
-       public string resetearMedicoLabo(string codLab, int idMedico)
+    public string resetearMedicoLabo(string codLab, int idMedico)
+    {
+        string resultado = "";
+        SqlConnection dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
+        try
         {
-            string resultado = "";
-            SqlConnection dc;
-            try
+            SqlCommand command = new SqlCommand("resetMedicoEnLabo", dc);
+            command.CommandType = CommandType.StoredProcedure;
+            command.Parameters.AddWithValue("@codLab", codLab);
+            command.Parameters.AddWithValue("@idMedico", idMedico);
+            dc.Open();
+
+            object obj = command.ExecuteScalar();
+            if (obj != null)
             {
-                dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
-                IDataReader lector;
-                SqlCommand command = new SqlCommand();
-                command.CommandType = CommandType.StoredProcedure;
-                using (dc)
+                resultado = obj.ToString();
+            }
+            return resultado;
+        }
+        catch (Exception ex) { throw new Exception(ex.Message); }
+        finally { if (dc.State == ConnectionState.Open) dc.Close(); }
+    }
+
+    public IList<Especialidad> getEspecialidades(string codLab)
+    {
+        SqlConnection dc = new SqlConnection(ConfigurationManager.ConnectionStrings[codLab != "5110" ? "dermoConn" : "euroConn"].ConnectionString);
+        try
+        {
+            SqlCommand command = new SqlCommand("selectEspecialidades", dc);
+            command.CommandType = CommandType.StoredProcedure;
+            command.Parameters.AddWithValue("@codLab", codLab);
+            dc.Open();
+            IList<Especialidad> lista = new List<Especialidad>();
+            using (IDataReader lector = command.ExecuteReader())
+            {
+                while (lector.Read())
                 {
-                    dc.Open();
-
-                    command.Connection = dc;
-
-                    var parametros = new SqlParameter[]
-                                 {
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@codLab",
-                                         Value = codLab
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.Int,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@idMedico",
-                                         Value = idMedico
-                                     }
-                                 };
-                    command.Parameters.AddRange(parametros);
-
-                    command.CommandText = "resetMedicoEnLabo";
-                    lector = command.ExecuteReader();
-
-                    while (lector.Read())
-                    {
-                        resultado = lector[0].ToString();
-                    }
-                    lector.Close();
-                    lector.Dispose();
-
-                    dc.Close(); dc.Dispose();
-                    return resultado;
+                    Especialidad item = new Especialidad();
+                    item.CastDR(lector);
+                    lista.Add(item);
                 }
             }
-            catch (Exception ex)
-            {
-                dc = new System.Data.SqlClient.SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
-                dc.Close(); dc.Dispose();
-                throw new Exception(ex.Message);
-            }
+            return lista;
         }
+        catch (Exception ex) { throw new Exception(ex.Message); }
+        finally { if (dc.State == ConnectionState.Open) dc.Close(); }
+    }
 
-       public IList<Especialidad> getEspecialidades(string codLab)
+    public int editarMedicoLabo(string codLab, int idMedico, string nombre, string apellido, string mn, string mp, string idEspecialidad)
+    {
+        SqlConnection dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
+        try
         {
-			Especialidad item = new Especialidad();
-            SqlConnection dc;
-            try
+            SqlCommand command = new SqlCommand("editMedicoEnLabo", dc);
+            command.CommandType = CommandType.StoredProcedure;
+            command.Parameters.AddWithValue("@codLab", codLab);
+            command.Parameters.AddWithValue("@idMedico", idMedico);
+            command.Parameters.AddWithValue("@nombre", nombre);
+            command.Parameters.AddWithValue("@apellido", apellido);
+            command.Parameters.AddWithValue("@mn", mn);
+            command.Parameters.AddWithValue("@mp", mp);
+            command.Parameters.AddWithValue("@idEspecialidad", idEspecialidad);
+            dc.Open();
+            return Convert.ToInt32(command.ExecuteScalar());
+        }
+        catch (Exception ex) { throw new Exception(ex.Message); }
+        finally { if (dc.State == ConnectionState.Open) dc.Close(); }
+    }
+
+    public Medico getMedicoPorId(int idMedico, string codLab)
+    {
+        Medico item = null;
+        SqlConnection dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
+        try
+        {
+            SqlCommand command = new SqlCommand("getMedicoPorId", dc);
+            command.CommandType = CommandType.StoredProcedure;
+            command.Parameters.AddWithValue("@idMedico", idMedico);
+            command.Parameters.AddWithValue("@codLab", codLab);
+            dc.Open();
+            using (IDataReader lector = command.ExecuteReader())
             {
-				if(codLab != "5110"){
-					dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
-				}
-				else{
-					dc = new SqlConnection(ConfigurationManager.ConnectionStrings["euroConn"].ConnectionString);
-				}
-					
-                IDataReader lector;
-                SqlCommand command = new SqlCommand();
-                command.CommandType = CommandType.StoredProcedure;
-                using (dc)
+                if (lector.Read())
                 {
-                    dc.Open();
-
-                    command.Connection = dc;
-
-                    var parametros = new SqlParameter[]
-                                 {
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@codLab",
-                                         Value = codLab
-                                     }
-                                 };
-                    command.Parameters.AddRange(parametros);
-
-                    command.CommandText = "selectEspecialidades";
-                    lector = command.ExecuteReader();
-
-                    IList<Especialidad> lista;
-                    lista = new List<Especialidad>();
-
-                    while (lector.Read())
-                    {
-                        item = new Especialidad();
-                        item.CastDR(lector);
-                        lista.Add(item);
-                    }
-					
-                    lector.Close();
-                    lector.Dispose();
-
-                    dc.Close(); dc.Dispose();
-                    return lista;
+                    item = new Medico();
+                    item.CastDR(lector);
                 }
             }
-            catch (Exception ex)
-            {
-                if(codLab != "5110"){
-					dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
-				}
-				else{
-					dc = new SqlConnection(ConfigurationManager.ConnectionStrings["euroConn"].ConnectionString);
-				}
-				
-                dc.Close(); dc.Dispose();
-                throw new Exception(ex.Message);
-            }
         }
+        catch (Exception ex) { throw new Exception(ex.Message); }
+        finally { if (dc.State == ConnectionState.Open) dc.Close(); }
+        return item;
+    }
+}
 
-
-       public int editarMedicoLabo(string codLab,int idMedico,string nombre,string apellido,
-			string mn, string mp, string idEspecialidad)
+public static class ProcesosDermo
+{
+    public static bool UnificarRegistrosMedicos(int idPrincipal, int idDuplicado)
+    {
+        SqlConnection dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
+        SqlTransaction transaction = null;
+        try
         {
-            int resultado = -1;
-            SqlConnection dc;
-            try
+            dc.Open();
+            transaction = dc.BeginTransaction();
+            SqlCommand command = new SqlCommand();
+            command.Connection = dc;
+            command.Transaction = transaction;
+            command.CommandType = CommandType.Text;
+
+            string[] tablas = { "MedicoMensaje", "MedicoApmEnvio", "MedicoApmH", "RecetaEnvio", "MedicoApm", "RecetaCabecera" };
+            foreach (string tabla in tablas)
             {
-                dc = new SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
-                IDataReader lector;
-                SqlCommand command = new SqlCommand();
-                command.CommandType = CommandType.StoredProcedure;
-                using (dc)
-                {
-                    dc.Open();
-
-                    command.Connection = dc;
-
-                    var parametros = new SqlParameter[]
-                                 {
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@codLab",
-                                         Value = codLab
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.Int,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@idMedico",
-                                         Value = idMedico
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@nombre",
-                                         Value = nombre
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@apellido",
-                                         Value = apellido
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@mn",
-                                         Value = mn
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.VarChar,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@mp",
-                                         Value = mp
-                                     },
-                                  new SqlParameter
-                                     {
-                                         SqlDbType = SqlDbType.Int,
-                                         Direction = ParameterDirection.Input,
-                                         ParameterName = "@idEspecialidad",
-                                         Value = idEspecialidad
-                                     }
-                                 };
-                    command.Parameters.AddRange(parametros);
-
-                    command.CommandText = "editMedicoEnLabo";
-                    lector = command.ExecuteReader();
-
-                    while (lector.Read())
-                    {
-                        resultado = int.Parse(lector[0].ToString());
-                    }
-                    lector.Close();
-                    lector.Dispose();
-
-                    dc.Close(); dc.Dispose();
-                    return resultado;
-                }
+                command.CommandText = "UPDATE " + tabla + " SET idMedico = @idPrincipal WHERE idMedico = @idDuplicado";
+                command.Parameters.Clear();
+                command.Parameters.AddWithValue("@idPrincipal", idPrincipal);
+                command.Parameters.AddWithValue("@idDuplicado", idDuplicado);
+                command.ExecuteNonQuery();
             }
-            catch (Exception ex)
-            {
-                dc = new System.Data.SqlClient.SqlConnection(ConfigurationManager.ConnectionStrings["dermoConn"].ConnectionString);
-                dc.Close(); dc.Dispose();
-                throw new Exception(ex.Message);
-            }
+            transaction.Commit();
+            return true;
         }
-
+        catch (Exception ex)
+        {
+            if (transaction != null) transaction.Rollback();
+            throw new Exception(ex.Message);
+        }
+        finally { if (dc.State == ConnectionState.Open) dc.Close(); }
+    }
 }

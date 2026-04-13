@@ -177,9 +177,17 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="UnificarMedicos.aspx" />
+    <Compile Include="UnificarMedicos.aspx.cs">
+      <DependentUpon>UnificarMedicos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
     <Content Include="Account\Login.aspx" />
     <Content Include="Account\OpenAuthProviders.ascx" />
     <Content Include="Account\Register.aspx" />
+    <Compile Include="ApiResponse.cs" />
+    <Compile Include="Medico.cs" />
+    <Compile Include="Select.cs" />
     <Content Include="Content\css\bootstrap-datetimepicker.css" />
     <Content Include="Content\css\bootstrap-datetimepicker.min.css" />
     <Content Include="Content\css\bootstrap-grid.css" />
@@ -228,7 +236,7 @@
     <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <Content Include="UnificarMedicos.aspx" />
+    <Compile Include="Startup.cs" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
@@ -244,7 +252,6 @@
       <DependentUpon>Register.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="ApiResponse.cs" />
     <Compile Include="FileUploadSimulator.cs" />
     <Compile Include="Consultas.cs" />
     <Compile Include="Consultas1.cs" />
@@ -254,12 +261,9 @@
     <Compile Include="IdentityModels.cs" />
     <Compile Include="Insert.cs" />
     <Compile Include="LogBackDermo.cs" />
-    <Compile Include="Medico.cs" />
     <Compile Include="Producto.cs" />
-    <Compile Include="Select.cs" />
     <Compile Include="SqlServerTypes\Loader.cs" />
     <Compile Include="Startup.Auth.cs" />
-    <Compile Include="Startup.cs" />
     <Compile Include="Index.aspx.cs">
       <DependentUpon>Index.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -279,10 +283,6 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Reportes.aspx.cs">
       <DependentUpon>Reportes.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="UnificarMedicos.aspx.cs">
-      <DependentUpon>UnificarMedicos.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
   </ItemGroup>
